@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><i>Audiobooks for Mark</i></title>
+<title>Audiobooks for Mark</title>
 
 <style>
 :root {
@@ -27,6 +27,7 @@ body {
   color: var(--text);
 }
 
+/* HEADER */
 header {
   background: var(--green);
   color: white;
@@ -53,11 +54,12 @@ header p {
   line-height: 1.7;
 }
 
+/* ORIGINAL NAVIGATION */
 nav {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: #B5121B !important;
+  background: #fffdf8;
   padding: 15px 10px;
   display: flex;
   justify-content: center;
@@ -68,22 +70,20 @@ nav {
 
 nav a {
   text-decoration: none;
-  background-color: #344d42;
-  color: white;
-  border: 1px solid white;
+  color: var(--green);
+  border: 1px solid #d9d7cc;
   border-radius: 30px;
   padding: 9px 17px;
   font: 12px Arial, sans-serif;
-  transition: all .25s ease;
+  transition: .2s;
 }
 
-/* Hover */
 nav a:hover {
-  background-color: #c49a58;
-  color: #ffffff;
-  border-color: #ffffff;
+  background: var(--green);
+  color: white;
 }
 
+/* INTRO */
 .intro {
   max-width: 750px;
   margin: 55px auto 35px;
@@ -101,6 +101,7 @@ nav a:hover {
   line-height: 1.8;
 }
 
+/* BOOK SECTIONS */
 .section {
   max-width: 900px;
   margin: 60px auto;
@@ -115,6 +116,7 @@ nav a:hover {
   margin-bottom: 35px;
 }
 
+/* BOOK CARDS */
 .book {
   display: flex;
   gap: 30px;
@@ -162,6 +164,7 @@ nav a:hover {
   margin: 20px 0;
 }
 
+/* BOOK LINKS */
 .links {
   display: flex;
   flex-wrap: wrap;
@@ -191,6 +194,7 @@ nav a:hover {
   opacity: .75;
 }
 
+/* FOOTER */
 footer {
   background: var(--green);
   color: white;
@@ -203,6 +207,7 @@ footer p {
   color: #e6e2d8;
 }
 
+/* MOBILE */
 @media (max-width: 600px) {
   .book {
     flex-direction: column;
@@ -236,17 +241,21 @@ footer p {
 <header>
   <div class="eyebrow">A little gift for you</div>
   <h1><i>Mark</i> My <i>Words</i></h1>
-  <p>A collection of stories we think you'll love.<br>
-  Grab some snacks for the road and hit play!</p>
+  <p>
+    A collection of stories we think you'll love.<br>
+    Grab some snacks for the road and hit play!
+  </p>
 </header>
 
+<!-- NAVIGATION -->
 <nav>
   <a href="#all-books">All Books</a>
-  <a href="#mystery">Fiction</a>
-  <a href="#romance">Fantasy</a>
-  <a href="#fantasy">Non-Fiction</a>
+  <a href="#fiction">Fiction</a>
+  <a href="#fantasy">Fantasy</a>
+  <a href="#nonfiction">Non-Fiction</a>
 </nav>
 
+<!-- INTRO -->
 <div class="intro">
   <h2>Hmm what should I listen to...?</h2>
   <p>
@@ -255,16 +264,22 @@ footer p {
   </p>
 </div>
 
+<!-- BOOK COLLECTION -->
 <section class="section" id="all-books">
+
   <h2 class="section-title">The Books</h2>
 
-  <!-- BOOK 1 -->
+  <!-- FICTION -->
   <article class="book" id="fiction">
-    <img src="images/book1.jpg" alt="Book cover">
+
+    <img src="images/book1.jpg" alt="Dungeon Crawler Carl book cover">
 
     <div class="book-info">
-      <div class="category">fiction / litrpg</div>
+
+      <div class="category">Fiction / LitRPG</div>
+
       <h3>DUNGEON CRAWLER CARL</h3>
+
       <div class="author">By Matt Dinniman</div>
 
       <p class="description">
@@ -272,21 +287,29 @@ footer p {
       </p>
 
       <div class="links">
-        <a class="audible" href="https://www.audible.com/pd/Dungeon-Crawler-Carl-Audiobook/B08V8B2CGV"
-           target="_blank" rel="noopener">
+
+        <a class="audible"
+           href="https://www.audible.com/pd/Dungeon-Crawler-Carl-Audiobook/B08V8B2CGV"
+           target="_blank"
+           rel="noopener">
           Listen on Audible
         </a>
+
       </div>
     </div>
   </article>
 
-  <!-- BOOK 2 -->
+  <!-- FANTASY -->
   <article class="book" id="fantasy">
+
     <img src="images/book2.jpg" alt="Book cover">
 
     <div class="book-info">
-      <div class="category">fantasy</div>
+
+      <div class="category">Fantasy</div>
+
       <h3>sooo</h3>
+
       <div class="author">whooo</div>
 
       <p class="description">
@@ -294,53 +317,76 @@ footer p {
       </p>
 
       <div class="links">
-        <a class="borrow" href="PASTE-OCLS-LINK-HERE"
-           target="_blank" rel="noopener">
+
+        <a class="borrow"
+           href="PASTE-OCLS-LINK-HERE"
+           target="_blank"
+           rel="noopener">
           Borrow on OCLS
         </a>
 
-        <a class="audible" href="PASTE-AUDIBLE-LINK-HERE"
-           target="_blank" rel="noopener">
+        <a class="audible"
+           href="PASTE-AUDIBLE-LINK-HERE"
+           target="_blank"
+           rel="noopener">
           Listen on Audible
         </a>
+
       </div>
     </div>
   </article>
 
-  <!-- BOOK 3 -->
-  <article class="book" id="science fiction">
+  <!-- NON-FICTION -->
+  <article class="book" id="nonfiction">
+
     <img src="images/book3.jpg" alt="Book cover">
 
     <div class="book-info">
-      <div class="category">Science Fiction</div>
+
+      <div class="category">Non-Fiction</div>
+
       <h3>OOH AHH</h3>
-      <div class="author">By hopefully  a human being</div>
+
+      <div class="author">By hopefully a human being</div>
 
       <p class="description">
         my bf has a cute butt
       </p>
 
       <div class="links">
-        <a class="borrow" href="PASTE-OCLS-LINK-HERE"
-           target="_blank" rel="noopener">
+
+        <a class="borrow"
+           href="PASTE-OCLS-LINK-HERE"
+           target="_blank"
+           rel="noopener">
           Borrow on OCLS
         </a>
 
-        <a class="audible" href="PASTE-AUDIBLE-LINK-HERE"
-           target="_blank" rel="noopener">
+        <a class="audible"
+           href="PASTE-AUDIBLE-LINK-HERE"
+           target="_blank"
+           rel="noopener">
           Listen on Audible
         </a>
+
       </div>
     </div>
   </article>
 
 </section>
 
+<!-- FOOTER -->
 <footer>
+
   <h2>Happy Holidays!</h2>
+
   <p>From, Jon and LaVonne.</p>
-  <p>Ask us for the library login details!
-  No seriously, our library is so cool.</p>
+
+  <p>
+    Ask us for the library login details!<br>
+    No seriously, our library is so cool.
+  </p>
+
 </footer>
 
 </body>
