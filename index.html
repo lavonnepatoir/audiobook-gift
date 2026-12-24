@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Audiobook Edit</title>
+
+<style>
+:root {
+  --green: #344d42;
+  --cream: #f8f5ee;
+  --gold: #c49a58;
+  --text: #30352f;
+  --muted: #77796f;
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--text);
+}
+
+header {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 75px 20px 65px;
+}
+
+header .eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  font: 11px Arial, sans-serif;
+  color: #dfc99f;
+}
+
+header h1 {
+  font-size: clamp(38px, 7vw, 65px);
+  font-weight: normal;
+  margin: 20px 0 12px;
+}
+
+header p {
+  font-size: 17px;
+  color: #e6e2d8;
+  line-height: 1.7;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #fffdf8;
+  padding: 15px 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px #00000010;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--green);
+  border: 1px solid #d9d7cc;
+  border-radius: 30px;
+  padding: 9px 17px;
+  font: 12px Arial, sans-serif;
+  transition: .2s;
+}
+
+nav a:hover {
+  background: var(--green);
+  color: white;
+}
+
+.intro {
+  max-width: 750px;
+  margin: 55px auto 35px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.intro h2 {
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.intro p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  scroll-margin-top: 85px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: normal;
+  margin-bottom: 35px;
+}
+
+.book {
+  display: flex;
+  gap: 30px;
+  background: #fffdf8;
+  padding: 28px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px #00000008;
+  scroll-margin-top: 90px;
+}
+
+.book img {
+  width: 175px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 4px;
+  box-shadow: 3px 4px 10px #00000020;
+}
+
+.book-info {
+  flex: 1;
+}
+
+.category {
+  font: 11px Arial, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.book h3 {
+  font-size: 27px;
+  font-weight: normal;
+  margin: 10px 0 5px;
+}
+
+.author {
+  color: var(--muted);
+  font-style: italic;
+}
+
+.description {
+  line-height: 1.8;
+  font-size: 15px;
+  margin: 20px 0;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.links a {
+  text-decoration: none;
+  padding: 12px 17px;
+  border-radius: 5px;
+  font: 12px Arial, sans-serif;
+  text-align: center;
+}
+
+.borrow {
+  background: var(--green);
+  color: white;
+}
+
+.audible {
+  border: 1px solid var(--green);
+  color: var(--green);
+}
+
+.links a:hover {
+  opacity: .75;
+}
+
+footer {
+  background: var(--green);
+  color: white;
+  text-align: center;
+  padding: 45px 20px;
+  line-height: 1.8;
+}
+
+footer p {
+  color: #e6e2d8;
+}
+
+@media (max-width: 600px) {
+  .book {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 22px;
+  }
+
+  .book img {
+    width: 165px;
+    height: 245px;
+  }
+
+  .links {
+    justify-content: center;
+  }
+
+  nav {
+    gap: 6px;
+  }
+
+  nav a {
+    padding: 8px 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="eyebrow">A little gift for you</div>
+  <h1>The Audiobook Edit</h1>
+  <p>A collection of stories we think you'll love.<br>
+  Pick a book, find a cozy spot, and press play.</p>
+</header>
+
+<nav>
+  <a href="#all-books">All Books</a>
+  <a href="#mystery">Mystery</a>
+  <a href="#romance">Romance</a>
+  <a href="#fantasy">Fantasy</a>
+</nav>
+
+<div class="intro">
+  <h2>Something good to listen to...</h2>
+  <p>
+    We put together this little collection just for you.
+    Whether you're in the mood for a mystery, a love story,
+    or an adventure, there's something here waiting for you.
+    Happy listening!
+  </p>
+</div>
+
+<section class="section" id="all-books">
+  <h2 class="section-title">The Book Collection</h2>
+
+  <!-- BOOK 1 -->
+  <article class="book" id="mystery">
+    <img src="images/book1.jpg" alt="Book cover">
+
+    <div class="book-info">
+      <div class="category">Mystery / Thriller</div>
+      <h3>BOOK TITLE HERE</h3>
+      <div class="author">By Author Name</div>
+
+      <p class="description">
+        Write why we're recommending this book here.
+        What makes it interesting? Why do we think
+        you'll enjoy listening to it?
+      </p>
+
+      <div class="links">
+        <a class="borrow" href="PASTE-OCLS-LINK-HERE"
+           target="_blank" rel="noopener">
+          Borrow on OCLS
+        </a>
+
+        <a class="audible" href="PASTE-AUDIBLE-LINK-HERE"
+           target="_blank" rel="noopener">
+          Listen on Audible
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 2 -->
+  <article class="book" id="romance">
+    <img src="images/book2.jpg" alt="Book cover">
+
+    <div class="book-info">
+      <div class="category">Romance</div>
+      <h3>BOOK TITLE HERE</h3>
+      <div class="author">By Author Name</div>
+
+      <p class="description">
+        Write your personalized recommendation here.
+        Maybe mention the characters, the storyline,
+        or why this one made you think of them.
+      </p>
+
+      <div class="links">
+        <a class="borrow" href="PASTE-OCLS-LINK-HERE"
+           target="_blank" rel="noopener">
+          Borrow on OCLS
+        </a>
+
+        <a class="audible" href="PASTE-AUDIBLE-LINK-HERE"
+           target="_blank" rel="noopener">
+          Listen on Audible
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 3 -->
+  <article class="book" id="fantasy">
+    <img src="images/book3.jpg" alt="Book cover">
+
+    <div class="book-info">
+      <div class="category">Fantasy</div>
+      <h3>BOOK TITLE HERE</h3>
+      <div class="author">By Author Name</div>
+
+      <p class="description">
+        Write your personalized recommendation here.
+      </p>
+
+      <div class="links">
+        <a class="borrow" href="PASTE-OCLS-LINK-HERE"
+           target="_blank" rel="noopener">
+          Borrow on OCLS
+        </a>
+
+        <a class="audible" href="PASTE-AUDIBLE-LINK-HERE"
+           target="_blank" rel="noopener">
+          Listen on Audible
+        </a>
+      </div>
+    </div>
+  </article>
+
+</section>
+
+<footer>
+  <h2>Happy Listening ♡</h2>
+  <p>Made with love, just for you.</p>
+  <p>Need help accessing the library?
+  Ask us for the library login details!</p>
+</footer>
+
+</body>
+</html>
