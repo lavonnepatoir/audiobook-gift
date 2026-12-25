@@ -13,6 +13,8 @@
   --gold: #c49a58;
   --text: #30352f;
   --muted: #77796f;
+  --jon-orange: #d98232;
+  --lavonne-pink: #e58bb5;
 }
 
 * {
@@ -112,7 +114,16 @@ nav a:hover {
   text-align: center;
   font-size: 30px;
   font-weight: normal;
-  margin-bottom: 35px;
+  margin-bottom: 15px;
+}
+
+/* JON'S PREFACE */
+.preface {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--muted);
+  text-align: center;
+  margin: 0 auto 35px;
 }
 
 /* BOOK CARDS */
@@ -139,11 +150,13 @@ nav a:hover {
   flex: 1;
 }
 
+/* GENRES - ORIGINAL GOLD COLOR */
 .category {
   font: 11px Arial, sans-serif;
-  letter-spacing: 2px;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   color: var(--gold);
+  line-height: 1.7;
 }
 
 .book h3 {
@@ -157,10 +170,16 @@ nav a:hover {
   font-style: italic;
 }
 
+/* DESCRIPTION COLORS */
 .description {
+  color: var(--jon-orange);
   line-height: 1.8;
   font-size: 15px;
   margin: 20px 0;
+}
+
+.description .lavonne {
+  color: var(--lavonne-pink);
 }
 
 /* BOOK LINKS */
@@ -179,14 +198,14 @@ nav a:hover {
   text-align: center;
 }
 
-.borrow {
-  background: var(--green);
-  color: white;
-}
-
 .audible {
   border: 1px solid var(--green);
   color: var(--green);
+}
+
+.goodreads {
+  background: var(--green);
+  color: white;
 }
 
 .links a:hover {
@@ -249,9 +268,9 @@ footer p {
 <!-- NAVIGATION -->
 <nav>
   <a href="#all-books">All Books</a>
-  <a href="#fiction">Fiction</a>
   <a href="#fantasy">Fantasy</a>
-  <a href="#nonfiction">Non-Fiction</a>
+  <a href="#science-fiction">Science Fiction</a>
+  <a href="#comedy">Comedy</a>
 </nav>
 
 <!-- INTRO -->
@@ -268,106 +287,208 @@ footer p {
 
   <h2 class="section-title">The Books</h2>
 
-  <!-- FICTION -->
+  <p class="preface">
+    All of these summaries were lovingly summarized by Jon, entirely from the top of his head.
+  </p>
+
+  <!-- BOOK 1 -->
   <article class="book" id="fiction">
-
     <img src="images/book1.jpg" alt="Dungeon Crawler Carl book cover">
-
     <div class="book-info">
-
       <div class="category">Fiction / LitRPG</div>
-
       <h3>DUNGEON CRAWLER CARL</h3>
-
       <div class="author">By Matt Dinniman</div>
-
       <p class="description">
-        [insert words from my boyfriend Jon]
+        Have you ever fantasized about what being in a role-playing game would be like? Me neither, but this was a really fun read because you might just find yourself rooting more for the pets than the people
+        <span class="lavonne">(if you're cat person, that is)</span>.
       </p>
-
       <div class="links">
-
-        <a class="audible"
-           href="https://www.audible.com/pd/Dungeon-Crawler-Carl-Audiobook/B08V8B2CGV"
-           target="_blank"
-           rel="noopener">
-          Listen on Audible
-        </a>
-
+        <a class="audible" href="https://www.audible.com/pd/Dungeon-Crawler-Carl-Audiobook/B08V8B2CGV" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/en/book/show/54659324-dungeon-crawler-carl" target="_blank" rel="noopener">Goodreads</a>
       </div>
     </div>
   </article>
 
-  <!-- FANTASY -->
+  <!-- BOOK 2 -->
   <article class="book" id="fantasy">
-
-    <img src="images/book2.jpg" alt="Book cover">
-
+    <img src="images/book2.jpg" alt="The Will of the Many book cover">
     <div class="book-info">
-
-      <div class="category">Fantasy</div>
-
-      <h3>sooo</h3>
-
-      <div class="author">whooo</div>
-
+      <div class="category">Fantasy / Science-Fiction</div>
+      <h3>THE WILL OF THE MANY</h3>
+      <div class="author">By James Islington</div>
       <p class="description">
-        What where why
+        If the Roman Empire was a multi-leveled marketing scheme. Throw in some political intrigue and archeological ruins
+        <span class="lavonne">(for funsies)</span>
+        and you're in for a great read.
       </p>
-
       <div class="links">
-
-        <a class="borrow"
-           href="PASTE-OCLS-LINK-HERE"
-           target="_blank"
-           rel="noopener">
-          Borrow on OCLS
-        </a>
-
-        <a class="audible"
-           href="PASTE-AUDIBLE-LINK-HERE"
-           target="_blank"
-           rel="noopener">
-          Listen on Audible
-        </a>
-
+        <a class="audible" href="https://www.audible.com/pd/The-Will-of-the-Many-Audiobook/B0BXTL5Y9C" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/62919748.The_Will_of_the_Many" target="_blank" rel="noopener">Goodreads</a>
       </div>
     </div>
   </article>
 
-  <!-- NON-FICTION -->
-  <article class="book" id="nonfiction">
-
-    <img src="images/book3.jpg" alt="Book cover">
-
+  <!-- BOOK 3 -->
+  <article class="book">
+    <img src="images/book3.jpg" alt="The Blade Itself book cover">
     <div class="book-info">
-
-      <div class="category">Non-Fiction</div>
-
-      <h3>OOH AHH</h3>
-
-      <div class="author">By hopefully a human being</div>
-
+      <div class="category">Fantasy</div>
+      <h3>THE BLADE ITSELF</h3>
+      <div class="author">By Joe Abercrombie</div>
       <p class="description">
-        my bf has a cute butt
+        Off to see the Wizard?
+        <span class="lavonne">(Of Oz??)</span>
+        What if the Wizard came to see you? A maniac, a thief, and a spoiled brat... I'm sure there's a joke in there somewhere... all have to answer a call from the most famous person in the world? But what is their quest really about?
       </p>
-
       <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/The-Blade-Itself-Audiobook/B014LL6R5U" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/30736894-the-blade-itself" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
 
-        <a class="borrow"
-           href="PASTE-OCLS-LINK-HERE"
-           target="_blank"
-           rel="noopener">
-          Borrow on OCLS
-        </a>
+  <!-- BOOK 4 -->
+  <article class="book" id="science-fiction">
+    <img src="images/book4.jpg" alt="We Are Legion We Are Bob book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction</div>
+      <h3>WE ARE LEGION (WE ARE BOB)</h3>
+      <div class="author">By Dennis E. Taylor</div>
+      <p class="description">
+        Ever thought about exploring the galaxy? Imagine doing it with more versions of you, but each one is more annoying than the last.
+        <span class="lavonne">(Yes, really.)</span>
+        This nerd's comedic adventure as a space probe has had me re-reading it several times over.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/We-Are-Legion-We-Are-Bob-Audiobook/B01L082HJ2" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/32109569" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
 
-        <a class="audible"
-           href="PASTE-AUDIBLE-LINK-HERE"
-           target="_blank"
-           rel="noopener">
-          Listen on Audible
-        </a>
+  <!-- BOOK 5 -->
+  <article class="book">
+    <img src="images/book5.jpg" alt="Armada book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction</div>
+      <h3>ARMADA</h3>
+      <div class="author">By Ernest Cline</div>
+      <p class="description">
+        You know all those conspiracy theories? That said video games were a psy-op for the military to train children? Imagine instead it was to prepare them for an alien invasion.
+        <span class="lavonne">(Ooh ahh.)</span>
+        And the player at the top of the leaderboard? Only a teenager.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/Armada-Audiobook/B00VN0Q8XY" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/39905789-armada" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
 
+  <!-- BOOK 6 -->
+  <article class="book">
+    <img src="images/book6.jpg" alt="Red Rising book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction / Dystopian-Fiction</div>
+      <h3>RED RISING</h3>
+      <div class="author">By Pierce Brown</div>
+      <p class="description">
+        He would have lived in peace, but his enemies brought him war. Find out what happens when a poor underground mining kid is trying to take on a fascist space-faring regime cosplaying as the Roman Empire
+        <span class="lavonne">(I love cosplay!)</span>.
+        Secrecy, plots, and amazing combat. Plot twists I never saw coming!
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/Red-Rising-Audiobook/B00I2VWW5U" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/29765781-red-rising" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 7 -->
+  <article class="book">
+    <img src="images/book7.jpg" alt="Empire of Silence book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction / Space Opera</div>
+      <h3>EMPIRE OF SILENCE</h3>
+      <div class="author">By Christopher Ruocchio</div>
+      <p class="description">
+        Yet another galactic empire, but this time from the eyes of the elite. A young man finds out just how big the universe is and how important the smallest piece can be. Cultures clash, gods awaken, and it all rests on the shoulders of someone who wishes he wasn't there.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/Empire-of-Silence-Audiobook/B07BGZWW63" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/68043199-empire-of-silence" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 8 -->
+  <article class="book">
+    <img src="images/book8.jpg" alt="Project Hail Mary book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction</div>
+      <h3>PROJECT HAIL MARY</h3>
+      <div class="author">By Andy Weir</div>
+      <p class="description">
+        I'm sure you've seen the movie by now-- if not, what the hell dude-- but
+        <span class="lavonne">(and we know everybody says this)</span>
+        the book is 10x says this. Ray Porter's audiobook is the whole reason I got this on Audible and his performance turns it into something amazing.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/Project-Hail-Mary-Audiobook/B08G9PRS1K" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/57975321.Project_Hail_Mary" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 9 -->
+  <article class="book" id="comedy">
+    <img src="images/book9.jpg" alt="Off to Be the Wizard book cover">
+    <div class="book-info">
+      <div class="category">Comedy / Fantasy / Science-Fiction</div>
+      <h3>OFF TO BE THE WIZARD</h3>
+      <div class="author">By Scott Meyer</div>
+      <p class="description">
+        A lonely programmer stumbles upon something he shouldn't have while browsing the deep web. While on the run, he accidentally transports himself to Medieval England
+        <span class="lavonne">(woah)</span>
+        where he must use his computer skills to become a Wizard of Legend.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/Off-to-Be-the-Wizard-Audiobook/B00IIS32NI" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/32858845-off-to-be-the-wizard" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 10 -->
+  <article class="book">
+    <img src="images/book10.jpg" alt="The Player of Games book cover">
+    <div class="book-info">
+      <div class="category">Science-Fiction</div>
+      <h3>THE PLAYER OF GAMES</h3>
+      <div class="author">By Iain Banks</div>
+      <p class="description">
+        In a post-utopian world, there's not much left to do but to entertain yourself. Now imagine being so good at something the government wants you to use that skill, playing games, to conquer an empire so that there will be so that they don't have bother with the conquering themselves. Also... sent off to a foreign planet with a snarky robot that owes you money.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/The-Player-of-Games-Audiobook/B004EF2FOG" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/1260577.The_Player_of_Games" target="_blank" rel="noopener">Goodreads</a>
+      </div>
+    </div>
+  </article>
+
+  <!-- BOOK 11 -->
+  <article class="book">
+    <img src="images/book11.jpg" alt="The Kaiju Preservation Society book cover">
+    <div class="book-info">
+      <div class="category">Comedy / Science-Fiction</div>
+      <h3>THE KAIJU PRESERVATION SOCIETY</h3>
+      <div class="author">By John Scalzi</div>
+      <p class="description">
+        Lost your job during COVID? Forced to Doordash instead? Meeting an old friend leads to taking care of the world's most endangered species... 200 foot giant monsters... aka Kaiju. Learning the ropes is the easy part, not getting eaten by giant bugs is another story.
+      </p>
+      <div class="links">
+        <a class="audible" href="https://www.audible.com/pd/The-Kaiju-Preservation-Society-Audiobook/B098G33RYH" target="_blank" rel="noopener">Listen on Audible</a>
+        <a class="goodreads" href="https://www.goodreads.com/book/show/60643348.The_Kaiju_Preservation_Society" target="_blank" rel="noopener">Goodreads</a>
       </div>
     </div>
   </article>
@@ -376,16 +497,12 @@ footer p {
 
 <!-- FOOTER -->
 <footer>
-
   <h2>Happy Holidays!</h2>
-
   <p>From, Jon and LaVonne.</p>
-
   <p>
     Ask us for the library login details!<br>
     No seriously, our library is so cool.
   </p>
-
 </footer>
 
 </body>
