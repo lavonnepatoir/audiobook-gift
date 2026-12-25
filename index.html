@@ -266,11 +266,11 @@ footer p {
 </header>
 
 <!-- NAVIGATION -->
-<nav>
-  <a href="#all-books">All Books</a>
-  <a href="#fantasy">Fantasy</a>
-  <a href="#science-fiction">Science Fiction</a>
-  <a href="#comedy">Comedy</a>
+<nav id="genre-nav">
+  <a href="#all-books" data-filter="all" class="active">All Books</a>
+  <a href="#all-books" data-filter="fantasy">Fantasy</a>
+  <a href="#all-books" data-filter="science-fiction">Science-Fiction</a>
+  <a href="#all-books" data-filter="comedy">Comedy</a>
 </nav>
 
 <!-- INTRO -->
@@ -504,6 +504,46 @@ footer p {
     No seriously, our library is so cool.
   </p>
 </footer>
+
+  <script>
+const genreButtons = document.querySelectorAll('#genre-nav a');
+const books = document.querySelectorAll('.book');
+
+genreButtons.forEach(button => {
+  button.addEventListener('click', function(event) {
+    event.preventDefault();
+
+    const selectedGenre = this.dataset.filter;
+
+    // Show or hide books based on their genre
+    books.forEach(book => {
+      const genreText = book.querySelector('.category')
+        .textContent
+        .toLowerCase();
+
+      const genres = genreText.split('/').map(genre => genre.trim());
+
+      if (
+        selectedGenre === 'all' ||
+        genres.includes(selectedGenre)
+      ) {
+        book.style.display = 'flex';
+      } else {
+        book.style.display = 'none';
+      }
+    });
+
+    // Highlight the selected navigation button
+    genreButtons.forEach(btn => btn.classList.remove('active'));
+    this.classList.add('active');
+
+    // Return to the book collection
+    document.querySelector('#all-books').scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
 
 </body>
 </html>
